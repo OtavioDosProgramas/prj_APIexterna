@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Escola\\prj_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E858242-3A92-4BB8-A682-E6FF33B8322A}|prj_API.csproj|c:\\escola\\prj_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E858242-3A92-4BB8-A682-E6FF33B8322A}|prj_API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E858242-3A92-4BB8-A682-E6FF33B8322A}|prj_API.csproj|c:\\escola\\prj_api\\controllers\\githubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E858242-3A92-4BB8-A682-E6FF33B8322A}|prj_API.csproj|solutionrelative:controllers\\githubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E858242-3A92-4BB8-A682-E6FF33B8322A}|prj_API.csproj|c:\\escola\\prj_api\\githubrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E858242-3A92-4BB8-A682-E6FF33B8322A}|prj_API.csproj|solutionrelative:githubrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E858242-3A92-4BB8-A682-E6FF33B8322A}|prj_API.csproj|c:\\escola\\prj_api\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E858242-3A92-4BB8-A682-E6FF33B8322A}|prj_API.csproj|solutionrelative:githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E858242-3A92-4BB8-A682-E6FF33B8322A}|prj_API.csproj|c:\\escola\\prj_api\\igithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E858242-3A92-4BB8-A682-E6FF33B8322A}|prj_API.csproj|solutionrelative:igithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GitHubController.cs",
+              "DocumentMoniker": "C:\\Escola\\prj_API\\Controllers\\GitHubController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GitHubController.cs",
+              "ToolTip": "C:\\Escola\\prj_API\\Controllers\\GitHubController.cs",
+              "RelativeToolTip": "Controllers\\GitHubController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T23:12:30.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GitHubService.cs",
+              "DocumentMoniker": "C:\\Escola\\prj_API\\GitHubService.cs",
+              "RelativeDocumentMoniker": "GitHubService.cs",
+              "ToolTip": "C:\\Escola\\prj_API\\GitHubService.cs",
+              "RelativeToolTip": "GitHubService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T23:11:30.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IGitHubService.cs",
+              "DocumentMoniker": "C:\\Escola\\prj_API\\IGitHubService.cs",
+              "RelativeDocumentMoniker": "IGitHubService.cs",
+              "ToolTip": "C:\\Escola\\prj_API\\IGitHubService.cs",
+              "RelativeToolTip": "IGitHubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T23:11:01.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GitHubRepo.cs",
+              "DocumentMoniker": "C:\\Escola\\prj_API\\GitHubRepo.cs",
+              "RelativeDocumentMoniker": "GitHubRepo.cs",
+              "ToolTip": "C:\\Escola\\prj_API\\GitHubRepo.cs",
+              "RelativeToolTip": "GitHubRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T23:10:23.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Escola\\prj_API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Escola\\prj_API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T23:06:53.957Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
